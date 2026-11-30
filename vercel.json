@@ -15,5 +15,8 @@
       { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
       { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
     ] }
+  ],
+  "rewrites": [
+    { "source": "/suplemento", "destination": "/suplemento.html" }
   ]
 }
