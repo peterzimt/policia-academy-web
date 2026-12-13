@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Tu suplemento gratuito · Policía Academy</title>
-<meta name="description" content="Suplemento gratuito para los lectores de la colección Psicotécnicos Policía Nacional: tres simulacros ómnibus extra por libro, con soluciones explicadas." />
+<meta name="description" content="Suplemento gratuito para los lectores de la colecciones Psicotécnicos Policía Nacional y Psicotécnicos Guardia Civil: tres simulacros ómnibus extra por libro, con soluciones explicadas." />
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#0A1A38" />
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
@@ -55,13 +55,16 @@
 </section>
 
 <script>
-// Suplementos de los libros (QR en la primera y la última página): ?libro=pn1|pn2|pn3
+// Suplementos de los libros (QR en la primera y la última página): ?libro=pn1|pn2|pn3|gc1|gc2|gc3
 (function () {
   var Q = '3 simulacros ómnibus extra de 40 preguntas, con el formato del examen y las soluciones explicadas, que no están en los libros.';
   var S = {
     pn1: { libro: 'Libro 1 de Psicotécnicos Policía Nacional', cod: 'PN1' },
     pn2: { libro: 'Libro 2 de Psicotécnicos Policía Nacional', cod: 'PN2' },
-    pn3: { libro: 'Libro 3 de Psicotécnicos Policía Nacional', cod: 'PN3' }
+    pn3: { libro: 'Libro 3 de Psicotécnicos Policía Nacional', cod: 'PN3' },
+    gc1: { libro: 'Libro 1 de Psicotécnicos Guardia Civil', cod: 'GC1' },
+    gc2: { libro: 'Libro 2 de Psicotécnicos Guardia Civil', cod: 'GC2' },
+    gc3: { libro: 'Libro 3 de Psicotécnicos Guardia Civil', cod: 'GC3' }
   };
   var k = (new URLSearchParams(location.search).get('libro') || 'pn1').toLowerCase(), s = S[k] || S.pn1;
   document.getElementById('tit').textContent = 'Tu suplemento gratuito del ' + s.libro;
