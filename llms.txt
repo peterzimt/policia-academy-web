@@ -1,0 +1,18 @@
+# Policía Academy
+
+> App de preparación de la oposición a Policía Nacional (Escala Básica): temario de 45 temas, 5.681 preguntas tipo test y una sección de psicotécnicos con lecciones por tipo de pregunta y tests generados por código, distintos cada vez. Web, iOS y Android. Precio: 9,99 €/mes o 89,99 €/año. Plataforma independiente, sin relación con la Dirección General de la Policía.
+
+## Páginas principales
+
+- [Test psicotécnico gratis](https://policia.academy/test-psicotecnico-gratis.html): 10 preguntas (series, analogías, sinónimos, cálculo, dominó, lógica) sin registro, con corrección y explicación; sirve para Policía Nacional, Guardia Civil y otras oposiciones con psicotécnico.
+- [Psicotécnicos Policía Nacional](https://policia.academy/psicotecnicos-policia-nacional.html): cómo es la prueba de la Escala Básica (ómnibus de 40 preguntas, 4 opciones, los errores restan), fórmula de la nota y nota mínima.
+- [Temario Policía Nacional gratis](https://policia.academy/temario-policia-nacional-gratis.html): los 45 temas de la Escala Básica para leer gratis en la web.
+- [Precios](https://policia.academy/precios.html): plan mensual 9,99 € y plan anual 89,99 €.
+- [Libros](https://policia.academy/libros.html): colección «Psicotécnicos Policía Nacional» en tres libros de papel en Amazon (el método, entrenamiento, exámenes).
+- [Método SRS](https://policia.academy/metodo-srs.html): la repetición espaciada que usa la app para el temario.
+- [App](https://alumno.policia.academy): acceso a la app en el navegador.
+
+## Otras webs del autor
+
+- [ATCO Academy](https://atco.academy): preparación de la oposición de controlador aéreo (ENAIRE).
+- [Aristotl.es](https://aristotl.es): el método de estudio y los libros del autor.

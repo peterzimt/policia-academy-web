@@ -1,0 +1,206 @@
+{
+ "titulo": "Test psicotécnico gratis · Policía Academy",
+ "version": "2026-12-15",
+ "nota": "Preguntas generadas con los generadores de la app Policía Academy (src/data/psico) y revisadas una a una. Abecedario español de 27 letras (con Ñ).",
+ "preguntas": [
+  {
+   "id": 1,
+   "tipo": "Serie numérica",
+   "enunciado": "¿Qué número continúa la serie?",
+   "opciones": [
+    "44",
+    "37",
+    "40",
+    "51"
+   ],
+   "correcta": 0,
+   "explicacion": "Fíjate en las diferencias entre cada número y el siguiente: +3, +5, +7, +9. Crecen de 2 en 2, así que ahora toca +11: 33 + 11 = 44.",
+   "origen": "series-num/growing",
+   "serie": [
+    "9",
+    "12",
+    "17",
+    "24",
+    "33"
+   ]
+  },
+  {
+   "id": 2,
+   "tipo": "Serie de letras",
+   "enunciado": "¿Qué letra continúa la serie?",
+   "opciones": [
+    "X",
+    "W",
+    "U",
+    "V"
+   ],
+   "correcta": 3,
+   "explicacion": "Salto fijo de +4 letras contando la Ñ (abecedario español de 27 letras): C (3.ª), G (7.ª), K (11.ª), Ñ (15.ª), R (19.ª) y V (23.ª). Entre la R y la V quedan S, T y U.",
+   "origen": "series-letras/fixed",
+   "serie": [
+    "C",
+    "G",
+    "K",
+    "Ñ",
+    "R"
+   ]
+  },
+  {
+   "id": 3,
+   "tipo": "Analogía verbal",
+   "enunciado": "Cirujano es a bisturí como carpintero es a…",
+   "opciones": [
+    "volumen",
+    "serrucho",
+    "pincel",
+    "distancia"
+   ],
+   "correcta": 1,
+   "explicacion": "Relación: profesional y su herramienta de trabajo. El cirujano trabaja con el bisturí; el carpintero, con el serrucho. «Pincel» también es una herramienta, pero del pintor: es la trampa.",
+   "origen": "verbal/analogia"
+  },
+  {
+   "id": 4,
+   "tipo": "Cálculo",
+   "enunciado": "¿Cuánto es 3/8 de 152?",
+   "opciones": [
+    "50",
+    "53",
+    "57",
+    "52"
+   ],
+   "correcta": 2,
+   "explicacion": "Divide entre el denominador y multiplica por el numerador: 152 ÷ 8 = 19 y 19 × 3 = 57. Sin calculadora, como en el examen.",
+   "origen": "calculo/frac"
+  },
+  {
+   "id": 5,
+   "tipo": "Fichas de dominó",
+   "enunciado": "¿Qué ficha continúa la serie?",
+   "opciones": [
+    [
+     3,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "correcta": 0,
+   "explicacion": "Mira cada mitad por separado. Arriba suma 1 en cada ficha: 6, 0, 1, 2 → 3 (después del 6 viene el 0, como en un círculo). Abajo resta 1: 6, 5, 4, 3 → 2. La ficha que sigue es 3 arriba y 2 abajo.",
+   "origen": "domino/pm",
+   "fichas": [
+    [
+     6,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "formato": "domino"
+  },
+  {
+   "id": 6,
+   "tipo": "Serie numérica alterna",
+   "enunciado": "¿Qué número continúa la serie?",
+   "opciones": [
+    "39",
+    "31",
+    "35",
+    "34"
+   ],
+   "correcta": 2,
+   "explicacion": "Se alternan dos operaciones: ×2, −3, ×2, −3, ×2… La última fue ×2 (19 → 38), así que ahora toca −3: 38 − 3 = 35.",
+   "origen": "series-num/alt",
+   "serie": [
+    "7",
+    "14",
+    "11",
+    "22",
+    "19",
+    "38"
+   ]
+  },
+  {
+   "id": 7,
+   "tipo": "Sinónimos",
+   "enunciado": "Señale el sinónimo de «UFANO»:",
+   "opciones": [
+    "odio",
+    "orgulloso",
+    "apacible",
+    "abatido"
+   ],
+   "correcta": 1,
+   "explicacion": "«Ufano» se dice de quien se muestra orgulloso o satisfecho de algo. «Abatido» es lo contrario: poner el antónimo entre las opciones es la trampa más típica de este tipo de pregunta.",
+   "origen": "verbal/sinonimo"
+  },
+  {
+   "id": 8,
+   "tipo": "Razonamiento numérico",
+   "enunciado": "Si 5 agentes tardan 6 horas en revisar las grabaciones de un caso, ¿cuántas horas tardarán 2 agentes al mismo ritmo?",
+   "opciones": [
+    "12",
+    "15",
+    "13",
+    "17"
+   ],
+   "correcta": 1,
+   "explicacion": "Proporción inversa: con menos agentes se tarda más. Trabajo total = 5 × 6 = 30 horas-agente; repartido entre 2 agentes, 30 ÷ 2 = 15 horas. Si te sale menos de 6 horas, has aplicado la regla de tres directa.",
+   "origen": "razonamiento/inv"
+  },
+  {
+   "id": 9,
+   "tipo": "Serie combinada",
+   "enunciado": "¿Qué elemento continúa la serie?",
+   "opciones": [
+    "N18",
+    "M21",
+    "L18",
+    "M18"
+   ],
+   "correcta": 3,
+   "explicacion": "Son dos series a la vez. Las letras avanzan de 2 en 2: E, G, I, K → M. Los números suman 3: 6, 9, 12, 15 → 18. Respuesta: M18.",
+   "origen": "series-comb/arith",
+   "serie": [
+    "E6",
+    "G9",
+    "I12",
+    "K15"
+   ]
+  },
+  {
+   "id": 10,
+   "tipo": "Razonamiento lógico",
+   "enunciado": "Norma 1: «Si un aspirante supera la nota de corte, pasa a la prueba física». Norma 2: «Si pasa a la prueba física, se le cita para el reconocimiento médico». En el caso de Andrés, no se le citó para el reconocimiento médico. ¿Qué se puede afirmar con seguridad?",
+   "opciones": [
+    "Superó la nota de corte",
+    "No se puede afirmar nada de lo anterior",
+    "No superó la nota de corte",
+    "Pasó a la prueba física"
+   ],
+   "correcta": 2,
+   "explicacion": "«Si A, entonces B» solo permite dos deducciones: si pasa A, pasa B; y si NO pasa B, tampoco pasó A. Aquí no se le citó para el reconocimiento médico, luego no pasó a la prueba física (norma 2), luego no superó la nota de corte (norma 1).",
+   "origen": "logica/cadena"
+  }
+ ]
+}
